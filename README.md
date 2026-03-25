@@ -33,4 +33,5 @@ Las orejas son el toque final. No se mueven al mismo tiempo que el cuerpo:
 
 * Esto le da una textura "orgánica" y suave a la animación.
   # Guia de poses
-  https://lh3.googleusercontent.com/gg/AMW1TPrGx6h5nBsloFgoxcCr8cPvAduimrO-vjA_TjXZebKFhjFH1j1ukMW0iVJuB-mNvLgpsEaTLrlbvrdI0MNgpVWlV1brWPJjGUTZR_1xnaFl-CTkvxQDKveCVWVZSlXCPc9fD_56xNILF28PhYveWb8RWf910_TIWKSZz8sxKp2HTkyuVa0IVAI39ak-Tdxq2UfymRK1g4KytYqaYx-8FTN_0jjBJZDJbEPXViZE9A-vmxmDuUf7KlO-wXQtAwkLY182WsMDc4kRrlUs9LzS_gHMoioYKeATYo2LqyucRm1di4ZrBa4wrXlMafx7jjJAiux1T_AjpDPnXb-MOwNVxVev=s1024-rj
+<img width="775" height="439" alt="image" src="https://github.com/user-attachments/assets/9c8fab68-b05a-4add-8ad7-c6e580cf028f" />
+
